@@ -1,0 +1,16 @@
+# PANDUAN IDENTIFIKASI ANCAMAN SIBER & PHISHING
+PT Orsted Jaya Abadi
+
+## 1. Definisi Phishing
+Phishing adalah rekayasa sosial (social engineering) di mana penyerang menyamar sebagai entitas terpercaya (seperti bank, HR, atau tim IT) untuk mengelabui korban agar memberikan informasi sensitif seperti password, atau untuk mengunduh malware.
+
+## 2. Indikator Phishing (Red Flags)
+Jika Anda menerima email atau pesan dengan salah satu dari ciri-ciri berikut, waspadalah:
+- KETIDAKSESUAIAN SENDER: Alamat email pengirim terlihat aneh atau menggunakan trik tipografi. (Contoh: support@orstedjayaabadi-it.com atau huruf 'i' diganti 'l'). Tim internal selalu menggunakan @orstedjayaabadi.com.
+- URGENSI PALSU & ANCAMAN: Mengandung kalimat yang memaksa Anda bertindak cepat karena panik. (Contoh: "Akun Anda akan ditangguhkan dalam 24 jam jika tidak dikonfirmasi!").
+- PERMINTAAN KREDENSIAL: Meminta Anda memasukkan password, PIN, atau OTP. Tim IT TIDAK AKAN PERNAH meminta password Anda untuk alasan apapun.
+- TAUTAN (LINK) MENCURIGAKAN: Tautan mengarah ke situs web yang tidak dikenal, menggunakan pemendek URL (seperti bit.ly, tinyurl), atau domain yang tidak menggunakan protokol HTTPS.
+- LAMPIRAN BERBAHAYA: Email tidak terduga yang berisi lampiran (attachment) dengan ekstensi .exe, .scr, .zip, atau dokumen Office (.doc, .xls) yang meminta Anda untuk "Enable Macros" / Mengaktifkan Makro.
+
+## 3. Kewajiban Pelaporan
+Setiap karyawan yang mencurigai adanya email phishing WAJIB melaporkannya ke tim Security, dan DILARANG KERAS merespons email tersebut, mengklik tautannya, atau meneruskannya (forward) ke rekan kerja lain.

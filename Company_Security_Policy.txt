@@ -1,0 +1,19 @@
+# KEBIJAKAN KEAMANAN INFORMASI (COMPANY SECURITY POLICY)
+PT Orsted Jaya Abadi
+
+## 1. Tujuan Kebijakan
+Kebijakan ini bertujuan melindungi aset informasi perusahaan dari akses, modifikasi, atau perusakan yang tidak sah, guna memastikan integritas dan kerahasiaan data pelanggan serta operasional perusahaan.
+
+## 2. Klasifikasi Data
+Seluruh data perusahaan diklasifikasikan ke dalam tiga tingkat:
+- DATA PUBLIK: Informasi yang aman dibagikan ke publik (contoh: rilis pers, brosur pemasaran).
+- DATA INTERNAL: Informasi untuk kalangan karyawan saja, dilarang dibagikan ke pihak luar (contoh: direktori karyawan, pedoman internal, SOP perusahaan).
+- DATA RAHASIA (CONFIDENTIAL): Informasi sensitif berskala tinggi (contoh: Data pribadi pelanggan (PII), kode sumber / source code aplikasi, kredensial server, data keuangan). Pembocoran data rahasia merupakan pelanggaran berat.
+
+## 3. Aturan Penggunaan Perangkat (Acceptable Use)
+- Seluruh pekerjaan yang melibatkan Data Internal dan Data Rahasia wajib dilakukan menggunakan perangkat resmi perusahaan atau melalui koneksi VPN yang aman.
+- Dilarang keras mengirimkan Data Rahasia ke email pribadi (seperti Gmail/Yahoo) atau menyimpannya di layanan cloud publik pribadi tanpa enkripsi dan izin tertulis dari manajemen.
+- Pengguna dilarang menginstal perangkat lunak pihak ketiga yang tidak memiliki izin resmi dari tim IT (Shadow IT).
+
+## 4. Kepatuhan (Compliance)
+Pelanggaran terhadap kebijakan ini, baik disengaja maupun tidak (kelalaian), dapat berakibat pada sanksi indisipliner hingga pemutusan hubungan kerja, sesuai dengan hukum dan regulasi perlindungan data yang berlaku.

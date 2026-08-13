@@ -1,0 +1,20 @@
+# STANDAR OPERASIONAL PROSEDUR (SOP) RESPON INSIDEN KEAMANAN
+PT Orsted Jaya Abadi
+
+## 1. Penanganan Awal oleh Karyawan (Containment)
+Jika Anda menyadari telah mengklik tautan phishing, mengunduh file mencurigakan, atau perangkat Anda bertingkah aneh:
+- Segera putuskan koneksi internet pada perangkat Anda (matikan Wi-Fi atau cabut kabel LAN).
+- Jangan mematikan (shutdown) perangkat secara paksa, karena tim forensik mungkin memerlukan data dari memori (RAM).
+- Laporkan insiden SEGERA ke tim IT Security (SOC).
+
+## 2. Alur Pelaporan Insiden (Escalation)
+Laporan insiden keamanan (Security Ticket) dapat dibuat melalui asisten otomatis ini, atau dilaporkan langsung dengan format [REPORT SUSPICIOUS] melalui:
+- Portal Jira IT Service Desk
+- Channel Slack #it-support
+- Email ke it.support@orstedjayaabadi.com
+
+## 3. Tindakan Lanjutan oleh Tim SOC (Security Operations Center)
+- Triage: Tim SOC Tier 1 akan menerima tiket laporan dari Jira atau notifikasi webhook.
+- Isolasi & Analisis: Tim akan melakukan analisis statis/dinamis pada file atau tautan yang dilaporkan.
+- Pemantauan Sistem (Monitoring): Tim SOC akan memonitor log jaringan dan endpoint menggunakan Wazuh SIEM. Khusus untuk indikasi malware, agen Wazuh akan dikonfigurasi untuk menjalankan File Integrity Monitoring (FIM) guna mendeteksi apakah ada modifikasi file sistem yang tidak sah di komputer korban.
+- Mitigasi: Melakukan pemblokiran IP, domain, atau pengirim email berbahaya di level Firewall/Gateway.
